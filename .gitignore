@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.env
+**/.env
+__pycache__/
+.venv/
+
+# FaceLab AI - Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env.*
+.envrc
+
+# Python virtual environments
+venv/
+ENV/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
